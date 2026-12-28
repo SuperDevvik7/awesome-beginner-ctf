@@ -25,7 +25,6 @@ New to all of it? Do these four in order: the [picoCTF Primer](#start-here) → 
 
 ## Start here
 
-- [picoCTF Primer](https://primer.picoctf.org/) - The picoCTF team's own beginner book: terminal, encodings, crypto and more.
 - [Trail of Bits CTF Guide](https://trailofbits.github.io/ctf/) - A classic field guide to forensics, crypto and exploitation, written for students.
 - [CTFtime: What is a CTF?](https://ctftime.org/ctf-wtf/) - Jeopardy vs attack-defence formats explained in two minutes.
 - [CTF Wiki](https://ctf-wiki.org/en/) - A big community wiki that goes from basics to advanced in each category.
@@ -57,7 +56,6 @@ Always-on challenges you can do at your own pace.
 - [CTFtime](https://ctftime.org/) - The calendar, team rankings and write-ups for almost every public CTF; filter for "beginner".
 - [CTFtime upcoming events](https://ctftime.org/event/list/upcoming) - The list to check every Friday for weekend events.
 - [CyLab Security Academy competition](https://cylabacademy.org/competitors.html) - Carnegie Mellon's yearly student competition, formerly picoCTF; the gold standard first event.
-- [CSAW CTF](https://csaw.io/competition/capture-the-flag) - NYU's long-running student CTF with a qualifier anyone can play.
 - [DownUnderCTF](https://downunderctf.com/) - Australia's big student CTF with plenty of beginner challenges each year.
 - [UIUCTF](https://uiuc.tf/) - SIGPwny's yearly CTF with a well-labelled beginner track.
 - [Google CTF](https://capturetheflag.withgoogle.com/) - Hard main event, plus a Beginner's Quest in many years.
